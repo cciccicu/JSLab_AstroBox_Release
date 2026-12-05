@@ -48,10 +48,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.0.8",
-      "file_name": "downloads/JSLab-Community-Pro-2.0.8.rpk",
-      "versionCode": 2080,
+      "version": "2.0.9",
+      "file_name": "downloads/JSLab-Community-Pro-2.0.9.rpk",
+      "versionCode": 2090,
       "updatelogs": [
+        {
+          "version": "2.0.9",
+          "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
+        },
         {
           "version": "2.0.8",
           "content": "- 脚本同步按分块写入设备文件，降低传输大脚本时的峰值内存占用。\n- 改善脚本与字体传输失败时的提示，区分 JSLab 与系统组件的错误。\n- 包含 2.0.7 的图片与 Canvas 支持、等宽字体和新版帮助文档。"
@@ -75,10 +79,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.8",
-      "file_name": "downloads/JSLab-Community-Pro-2.0.8.rpk",
-      "versionCode": 2080,
+      "version": "2.0.9",
+      "file_name": "downloads/JSLab-Community-Pro-2.0.9.rpk",
+      "versionCode": 2090,
       "updatelogs": [
+        {
+          "version": "2.0.9",
+          "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
+        },
         {
           "version": "2.0.8",
           "content": "- 脚本同步按分块写入设备文件，降低传输大脚本时的峰值内存占用。\n- 改善脚本与字体传输失败时的提示，区分 JSLab 与系统组件的错误。\n- 包含 2.0.7 的图片与 Canvas 支持、等宽字体和新版帮助文档。"
@@ -102,10 +110,14 @@
       ]
     },
     "xmrw5": {
-      "version": "2.0.8",
-      "file_name": "downloads/JSLab-Community-RW-2.0.8.rpk",
-      "versionCode": 2080,
+      "version": "2.0.9",
+      "file_name": "downloads/JSLab-Community-RW-2.0.9.rpk",
+      "versionCode": 2090,
       "updatelogs": [
+        {
+          "version": "2.0.9",
+          "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
+        },
         {
           "version": "2.0.8",
           "content": "- 脚本同步按分块写入设备文件，降低传输大脚本时的峰值内存占用。\n- 改善脚本与字体传输失败时的提示，区分 JSLab 与系统组件的错误。\n- 包含 2.0.7 的图片与 Canvas 支持、等宽字体和新版帮助文档。"
@@ -125,10 +137,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "2.0.8",
-      "file_name": "downloads/JSLab-Community-RW-2.0.8.rpk",
-      "versionCode": 2080,
+      "version": "2.0.9",
+      "file_name": "downloads/JSLab-Community-RW-2.0.9.rpk",
+      "versionCode": 2090,
       "updatelogs": [
+        {
+          "version": "2.0.9",
+          "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
+        },
         {
           "version": "2.0.8",
           "content": "- 脚本同步按分块写入设备文件，降低传输大脚本时的峰值内存占用。\n- 改善脚本与字体传输失败时的提示，区分 JSLab 与系统组件的错误。\n- 包含 2.0.7 的图片与 Canvas 支持、等宽字体和新版帮助文档。"
@@ -148,10 +164,14 @@
       ]
     },
     "xmrw6": {
-      "version": "2.0.8",
-      "file_name": "downloads/JSLab-Community-RW-2.0.8.rpk",
-      "versionCode": 2080,
+      "version": "2.0.9",
+      "file_name": "downloads/JSLab-Community-RW-2.0.9.rpk",
+      "versionCode": 2090,
       "updatelogs": [
+        {
+          "version": "2.0.9",
+          "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
+        },
         {
           "version": "2.0.8",
           "content": "- 脚本同步按分块写入设备文件，降低传输大脚本时的峰值内存占用。\n- 改善脚本与字体传输失败时的提示，区分 JSLab 与系统组件的错误。\n- 包含 2.0.7 的图片与 Canvas 支持、等宽字体和新版帮助文档。"
