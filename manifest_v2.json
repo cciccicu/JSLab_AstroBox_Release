@@ -48,10 +48,14 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "2.0.9",
-      "file_name": "downloads/JSLab-Community-Pro-2.0.9.rpk",
-      "versionCode": 2091,
+      "version": "2.1.0",
+      "file_name": "downloads/JSLab-Community-Pro-2.1.0.rpk",
+      "versionCode": 2100,
       "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "JSLab 2.1.0\n- 优化 system.http.request 同步器网络代理与通道缓存（建议同步更新 JSLab Sync 插件至 2.0.3）\n- 全新改版手环端内置帮助文档与界面开发指南\n- 新增匿名基础统计与报错上报，持续优化稳定性"
+        },
         {
           "version": "2.0.9",
           "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码，菜单支持滚动，并修复选中后操作按钮显示异常。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
@@ -79,10 +83,14 @@
       ]
     },
     "xmb10p": {
-      "version": "2.0.9",
-      "file_name": "downloads/JSLab-Community-Pro-2.0.9.rpk",
-      "versionCode": 2091,
+      "version": "2.1.0",
+      "file_name": "downloads/JSLab-Community-Pro-2.1.0.rpk",
+      "versionCode": 2100,
       "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "JSLab 2.1.0\n- 优化 system.http.request 同步器网络代理与通道缓存（建议同步更新 JSLab Sync 插件至 2.0.3）\n- 全新改版手环端内置帮助文档与界面开发指南\n- 新增匿名基础统计与报错上报，持续优化稳定性"
+        },
         {
           "version": "2.0.9",
           "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码，菜单支持滚动，并修复选中后操作按钮显示异常。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
@@ -110,10 +118,14 @@
       ]
     },
     "xmrw5": {
-      "version": "2.0.9",
-      "file_name": "downloads/JSLab-Community-RW-2.0.9.rpk",
-      "versionCode": 2091,
+      "version": "2.1.0",
+      "file_name": "downloads/JSLab-Community-RW-2.1.0.rpk",
+      "versionCode": 2100,
       "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "JSLab 2.1.0\n- 优化 system.http.request 同步器网络代理与通道缓存（建议同步更新 JSLab Sync 插件至 2.0.3）\n- 全新改版手环端内置帮助文档与界面开发指南\n- 新增匿名基础统计与报错上报，持续优化稳定性"
+        },
         {
           "version": "2.0.9",
           "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码，菜单支持滚动，并修复选中后操作按钮显示异常。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
@@ -137,10 +149,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "2.0.9",
-      "file_name": "downloads/JSLab-Community-RW-2.0.9.rpk",
-      "versionCode": 2091,
+      "version": "2.1.0",
+      "file_name": "downloads/JSLab-Community-RW-2.1.0.rpk",
+      "versionCode": 2100,
       "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "JSLab 2.1.0\n- 优化 system.http.request 同步器网络代理与通道缓存（建议同步更新 JSLab Sync 插件至 2.0.3）\n- 全新改版手环端内置帮助文档与界面开发指南\n- 新增匿名基础统计与报错上报，持续优化稳定性"
+        },
         {
           "version": "2.0.9",
           "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码，菜单支持滚动，并修复选中后操作按钮显示异常。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
@@ -164,10 +180,14 @@
       ]
     },
     "xmrw6": {
-      "version": "2.0.9",
-      "file_name": "downloads/JSLab-Community-RW-2.0.9.rpk",
-      "versionCode": 2091,
+      "version": "2.1.0",
+      "file_name": "downloads/JSLab-Community-RW-2.1.0.rpk",
+      "versionCode": 2100,
       "updatelogs": [
+        {
+          "version": "2.1.0",
+          "content": "JSLab 2.1.0\n- 优化 system.http.request 同步器网络代理与通道缓存（建议同步更新 JSLab Sync 插件至 2.0.3）\n- 全新改版手环端内置帮助文档与界面开发指南\n- 新增匿名基础统计与报错上报，持续优化稳定性"
+        },
         {
           "version": "2.0.9",
           "content": "- 安全提醒：请从官方商店或开发者的官方发布渠道获取快应用，切勿下载或安装来源不明的快应用。仅运行来源可信、内容可确认的脚本。\n- 编辑器支持跨文件复制、剪切和粘贴选中的代码，菜单支持滚动，并修复选中后操作按钮显示异常。\n- 输入法新增表情输入与自定义快捷词，支持长按删除键连续删除。\n- 脚本界面组件支持点击、长按和触摸回调。\n- 增加高风险文件访问拦截与警告提示。"
